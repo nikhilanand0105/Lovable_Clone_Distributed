@@ -1,2 +1,2 @@
-com.codingshuttle.distributed_lovable.common_lib.security.SharedSecurityAutoConfiguration
-com.codingshuttle.distributed_lovable.common_lib.error.SharedExceptionAutoConfiguration
+com.nikhilanand0105.distributed_lovable.common_lib.security.SharedSecurityAutoConfiguration
+com.nikhilanand0105.distributed_lovable.common_lib.error.SharedExceptionAutoConfiguration

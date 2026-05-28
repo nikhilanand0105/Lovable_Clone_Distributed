@@ -8,7 +8,7 @@
 		<version>4.0.3</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.codingshuttle.distributed-lovable</groupId>
+	<groupId>com.nikhilanand0105.distributed-lovable</groupId>
 	<artifactId>api-gateway</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>api-gateway</name>
@@ -128,7 +128,7 @@
                 <version>3.4.4</version>
                 <configuration>
                     <to>
-                        <image>docker.io/anuj55149/lovable-${project.name}:${project.version}</image>
+                        <image>docker.io/nikhilanand0105/lovable-${project.name}:${project.version}</image>
                         <tags>
                             <tag>latest</tag>
                         </tags>

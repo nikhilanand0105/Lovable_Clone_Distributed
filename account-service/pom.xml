@@ -8,7 +8,7 @@
 		<version>4.0.3</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.codingshuttle.distributed-lovable</groupId>
+	<groupId>com.nikhilanand0105.distributed-lovable</groupId>
 	<artifactId>account-service</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>account-service</name>
@@ -117,7 +117,7 @@
 		</dependency>
 
         <dependency>
-            <groupId>com.codingshuttle.distributed-lovable</groupId>
+            <groupId>com.nikhilanand0105.distributed-lovable</groupId>
             <artifactId>common-lib</artifactId>
             <version>1.0.0</version>
         </dependency>
@@ -184,7 +184,7 @@
                 <version>3.4.4</version>
                 <configuration>
                     <to>
-                        <image>docker.io/anuj55149/lovable-${project.name}:${project.version}</image>
+                        <image>docker.io/nikhilanand0105/lovable-${project.name}:${project.version}</image>
                         <tags>
                             <tag>latest</tag>
                         </tags>
